@@ -1,4 +1,4 @@
-# version 1.39.0 - https://dcm.dev/changelog
+# version 1.40.0 - https://dcm.dev/changelog
 dart_code_metrics:
   rules:
     ### Common
@@ -20,6 +20,7 @@ dart_code_metrics:
     # - avoid-banned-types # * OK, we just don't have global config
     # - avoid-barrel-files # for now we use them
     - avoid-bitwise-operators-with-booleans
+    - avoid-block-in-switch-case
     - avoid-bottom-type-in-patterns
     - avoid-bottom-type-in-records
     - avoid-cascade-after-if-null
@@ -78,6 +79,7 @@ dart_code_metrics:
     - avoid-getter-prefix:
         prefix: "^get"
     - avoid-global-state
+    # - avoid-hardcoded-numbers # * OK, we just don't have global config
     # - avoid-high-cyclomatic-complexity # For now we catch this on CR.
     - avoid-identical-exception-handling-blocks
     - avoid-if-with-many-branches
@@ -99,6 +101,7 @@ dart_code_metrics:
     - avoid-keywords-in-wildcard-pattern
     - avoid-labels
     # - avoid-late-keyword
+    - avoid-legacy-web-import-conditions
     - avoid-local-functions:
         exclude:
           - test/**
@@ -114,6 +117,7 @@ dart_code_metrics:
     - avoid-misused-wildcard-pattern
     - avoid-mixing-named-and-positional-fields
     - avoid-multi-assignment
+    - avoid-multiple-blocks-in-switch-case
     - avoid-mutating-constant-collections
     # - avoid-mutating-parameters # we use ValueNotifier etc.
     # - avoid-negated-conditions # sometimes it might be better
@@ -177,11 +181,15 @@ dart_code_metrics:
           - context
     # - avoid-similar-names # way too pedantic
     - avoid-single-field-destructuring
+    - avoid-skipping-tests:
+        allow-explained: true
     - avoid-slow-collection-methods
     - avoid-stream-tostring
     - avoid-substring
     - avoid-suspicious-global-reference
     - avoid-suspicious-super-overrides
+    - avoid-test-in-test-invocation
+    - avoid-test-on
     - avoid-throw-in-catch-block
     - avoid-throw-objects-without-tostring
     # - avoid-throw # for now we just manually check this
@@ -204,6 +212,7 @@ dart_code_metrics:
     - avoid-unnecessary-conditionals
     - avoid-unnecessary-constructor
     - avoid-unnecessary-continue
+    - avoid-unnecessary-declaring-parameters
     - avoid-unnecessary-digit-separators
     - avoid-unnecessary-enum-arguments
     - avoid-unnecessary-enum-prefix
@@ -354,6 +363,7 @@ dart_code_metrics:
     - prefer-assert-initializers-first
     # - prefer-assigning-await-expressions # way too strict sometimes
     - prefer-async-await
+    # - prefer-block-in-switch-case # we use avoid-block-in-switch-case
     - prefer-boolean-prefixes:
         ignored-names:
           - value
@@ -420,6 +430,7 @@ dart_code_metrics:
     # - prefer-getter-over-method # way too pedantic
     - prefer-immediate-return
     - prefer-initializing-formals
+    - prefer-initializing-in-declaration
     - prefer-iterable-of
     - prefer-last
     - prefer-match-file-name:
@@ -441,6 +452,8 @@ dart_code_metrics:
     - prefer-overriding-parent-equality
     - prefer-parentheses-with-if-null
     # - prefer-prefixed-global-constants # * OK, we just don't have global config
+    - prefer-primary-constructors
+    # - primary-parameters-ordering # way too strict
     - prefer-private-extension-type-field
     - prefer-private-named-parameters
     - prefer-public-exception-classes
@@ -471,7 +484,9 @@ dart_code_metrics:
     - prefer-switch-expression
     - prefer-switch-with-enums:
         ignore-contains: true
+    - prefer-test-body-last
     - prefer-test-matchers
+    - prefer-test-name-first
     - prefer-test-structure
     - prefer-trailing-comma
     - use-existing-destructuring
@@ -550,9 +565,11 @@ dart_code_metrics:
     - prefer-define-hero-tag
     - prefer-extracting-callbacks
     - prefer-for-loop-in-children
+    # - prefer-gestures-semantics-role # ! a11y, revisit when prioritized (EAA)
     # - prefer-haptic-feedback-on-interaction # ! not decided yet, depends on UX
     - prefer-icon-button-tooltip
     # - prefer-localized-semantic-labels # ! a11y, revisit when prioritized (EAA)
+    # - prefer-merge-semantics-composite # ! a11y, revisit when prioritized (EAA)
     - prefer-padding-over-container
     # - prefer-semantics-header # ! a11y, revisit when prioritized (EAA)
     - prefer-single-setstate

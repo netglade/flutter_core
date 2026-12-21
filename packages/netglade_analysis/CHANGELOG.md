@@ -1,3 +1,17 @@
+## 25.0.0
+- Require Dart SDK 3.13.0 or later.
+- Adhere to DCM 1.40.0
+  - Add avoid-block-in-switch-case
+  - Add avoid-legacy-web-import-conditions
+  - Add avoid-multiple-blocks-in-switch-case
+  - Add avoid-skipping-tests
+  - Add avoid-test-in-test-invocation
+  - Add avoid-test-on
+  - Add avoid-unnecessary-declaring-parameters
+  - Add prefer-initializing-in-declaration
+  - Add prefer-primary-constructors
+  - Add prefer-test-body-last
+  - Add prefer-test-name-first
 ## 24.0.0
 - Adhere to DCM 1.39.0
   - Rename avoid-missing-image-alt to provide-image-semantic-label

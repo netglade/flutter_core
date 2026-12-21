@@ -1,3 +1,6 @@
+## 2.8.0
+- Require Dart SDK 3.13.0 or later.
+
 ## 2.7.0
 - Require Dart SDK 3.12.0 or later.
 
