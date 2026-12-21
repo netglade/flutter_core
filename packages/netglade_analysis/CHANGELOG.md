@@ -1,4 +1,5 @@
 ## 25.0.0
+- Require Dart SDK 3.13.0 or later.
 - Adhere to DCM 1.40.0
   - Add avoid-block-in-switch-case
   - Add avoid-legacy-web-import-conditions
@@ -8,6 +9,7 @@
   - Add avoid-test-on
   - Add avoid-unnecessary-declaring-parameters
   - Add prefer-initializing-in-declaration
+  - Add prefer-primary-constructors
   - Add prefer-test-body-last
   - Add prefer-test-name-first
 ## 24.0.0

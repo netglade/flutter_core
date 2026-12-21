@@ -1,14 +1,14 @@
 name: netglade_utils
 resolution: workspace
 description: Dart utils used internally at netglade.
-version: 2.7.0
+version: 2.8.0
 repository: https://github.com/netglade/flutter_core/tree/main/packages/netglade_utils
 issue_tracker: https://github.com/netglade/flutter_core/issues
 homepage: https://github.com/netglade/flutter_core
 documentation: https://github.com/netglade/flutter_core/tree/main/packages/netglade_utils
 
 environment:
-  sdk: ^3.12.0
+  sdk: ^3.13.0
 
 dependencies:
   characters: ^1.2.0

@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -77,7 +75,7 @@ class _UnderTestWidget extends HookWidget {
   }
 
   void _handlePushNextBtnPressed(BuildContext context) {
-    unawaited(Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const _MockPage())));
+    Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const _MockPage()));
   }
 }
 
@@ -121,16 +119,14 @@ void main() {
         home: Builder(
           builder: (context) => ElevatedButton(
             key: pushBtn,
-            onPressed: () => unawaited(
-              Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) {
-                    return _UnderTestWidget(
-                      routeObserver: observer,
-                      onAction: (v) => action = v,
-                    );
-                  },
-                ),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) {
+                  return _UnderTestWidget(
+                    routeObserver: observer,
+                    onAction: (v) => action = v,
+                  );
+                },
               ),
             ),
             child: const Text('Push me'),

@@ -1,3 +1,7 @@
+## 1.5.0
+- Require Dart SDK 3.13.0 or later.
+- Require Flutter SDK 3.47.0 or later.
+
 ## 1.4.0
 - Require Dart SDK 3.12.0 or later.
 - Require Flutter SDK 3.42.0 or later.

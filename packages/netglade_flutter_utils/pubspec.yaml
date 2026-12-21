@@ -1,15 +1,15 @@
 name: netglade_flutter_utils
 resolution: workspace
 description: Flutter utils used internally at netglade.
-version: 1.4.0
+version: 1.5.0
 repository: https://github.com/netglade/flutter_core/tree/main/packages/netglade_flutter_utils
 issue_tracker: https://github.com/netglade/flutter_core/issues
 homepage: https://github.com/netglade/flutter_core
 documentation: https://github.com/netglade/flutter_core/tree/main/packages/netglade_flutter_utils
 
 environment:
-  sdk: ^3.12.0
-  flutter: '>=3.42.0'
+  sdk: ^3.13.0
+  flutter: '>=3.47.0'
 
 dependencies:
   flutter:
